@@ -182,7 +182,8 @@
       "Demo": "https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/"
     },
     "classifications": [],
-    "domain": "ai"
+    "domain": "ai",
+    "pdf": "assets/papers/2026-arxiv-reasoning-data.pdf"
   },
   {
     "id": "sciencearena",
