@@ -4,6 +4,7 @@
     "filtering": "HFramework",
     "jittersketch": "JitterSketch",
     "reasoning-skills": "TRS",
+    "reasoning-data": "Primer",
     "sciencearena": "ScienceArena",
     "scf": "SCF",
     "voice-control": "Edge-Optimized Voice Control",
@@ -20,6 +21,12 @@
       "id": "ai",
       "title": "LLMs",
       "topics": [
+        {
+          "label": "Reasoning data for post-training",
+          "papers": [
+            "reasoning-data"
+          ]
+        },
         {
           "label": "Efficient reasoning with reusable skills",
           "papers": [

@@ -163,23 +163,26 @@
     "title": "A Primer in Post-Training Reasoning Data: What We Know About How It Works",
     "authors": [
       "Yaoming Li",
-      "Guangxiang Zhao",
+      "Bokai Huang",
+      "Jiawen Tao",
       "Qilong Shi",
       "Lin Sun",
       "Xiangzheng Zhang",
+      "Guangxiang Zhao",
       "Tong Yang"
     ],
-    "venue": "arXiv preprint",
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2606.02113",
-    "description": "A study of reasoning data for post-training large language models.",
+    "venue": "ICLR",
+    "year": 2027,
+    "status": "accepted",
+    "url": "https://openreview.net/forum?id=5k57TFSnja",
+    "description": "A survey of over 150 works on how reasoning data are designed, evaluated, and scaled for post-training.",
     "links": {
+      "OpenReview": "https://openreview.net/forum?id=5k57TFSnja",
       "Code": "https://github.com/RenBing-Sumeru/Awesome-LLM-Reasoning-Data",
       "Demo": "https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/"
     },
     "classifications": [],
-    "domain": "ai",
-    "pdf": "assets/papers/2026-arxiv-reasoning-data.pdf"
+    "domain": "ai"
   },
   {
     "id": "sciencearena",
